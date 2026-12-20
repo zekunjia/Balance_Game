@@ -8,13 +8,13 @@ In each round Player 1 offers a set $`R`$ of $`k`$ distinct positive integers th
 
 In [Theorem 5.3][three], Barmpalias, Zhang and Zhan prove that Player 1 wins for $`k=3`$. They ask who wins for larger values of $`k`$.
 
-**[Theorem E (uniform form)](Balance_Game/EvenUniform.lean#L28).** A single computable strategy wins for Player 2 for every
+**[Theorem E (uniform form)](Balance_Game/EvenUniform.lean#L28).** Player 2 has a computable winning strategy for every
 
 $$
 k\ge 25\cdot 2^{100}(5^6+1)+1.
 $$
 
-One [Turing machine](Balance_Game/EvenUniform.lean#L39) computes each reply from Player 1’s previous offers and the current offer. It does not need $`k`$ as a separate input.
+A single [Turing machine](Balance_Game/EvenUniform.lean#L39) implements this strategy for all such $`k`$. It computes Player 2’s reply from the previous moves and Player 1’s current choice. It does not need $`k`$ as a separate input.
 
 In particular, [Player 2 wins](Balance_Game/EvenUniform.lean#L34) for $`k=2^{119}`$. The proof does not decide $`k=4`$.
 
@@ -25,19 +25,23 @@ Fix an integer $`k\ge 1`$. The players choose numbers from $`\{0,1,2,\ldots\}`$.
 1. Player 1 chooses a number not in $`A`$ and adds it to $`A`$.
 2. Player 2 passes or chooses an even number not in $`D`$ and adds it to $`D`$.
 
-The sets may overlap. Each addition counts separately, even if the other player has already chosen the same number.
+The sets $`A`$ and $`D`$ may overlap. If both players choose the same number, their choices count as two separate moves.
 
-**Winning rule.** After each individual move, including Player 1’s move before Player 2 can reply, consider every $`n\ge 0`$. Look back at the additions to $`\{0,\ldots,n\}`$ in the order they were made. Ignore passes and choices greater than $`n`$. Player 1 wins immediately if, for some $`n`$, either player makes $`k+1`$ consecutive additions in this list. Player 2 wins if this never happens.
+**Winning rule.** For each $`n\ge 0`$, keep an initially empty list. Whenever a player chooses a number at most $`n`$, append that player’s name to the list for $`n`$. Passes and choices greater than $`n`$ leave that list unchanged.
 
-> **Remark on the corrected balance game.** We take this to be the intended rule in [BZZ, §5.1][games]. For example, if both players choose $`4`$, both moves count for $`n=4`$, even though the second leaves $`A\cup D`$ unchanged.
+Player 1 wins as soon as either player’s name appears $`k+1`$ times in a row on any list, even if this happens on Player 1’s move before Player 2 can reply. Player 2 wins if this never happens.
 
-**[Theorem D (uniform form)](Balance_Game/Uniform.lean#L33).** A single computable strategy wins for Player 2 for every
+> **Remark on the corrected balance game.** We take this to be the intended rule in [BZZ, §5.1][games]. For example, if both players choose $`4`$, both names appear on the list for $`n=4`$, even though the second choice leaves $`A\cup D`$ unchanged.
+
+**[Theorem D (uniform form)](Balance_Game/Uniform.lean#L33).** Player 2 has a computable winning strategy for every
 
 $$
 k\ge J=2^{305}+2^{152}+1.
 $$
 
-The same Turing machine computes every reply from the previous moves and Player 1’s current choice. It does not need $`k`$. The [stronger bounds](Balance_Game/Results.lean#L60) hold for every $`n`$: in the list above, Player 1 makes at most $`J`$ consecutive additions and Player 2 never makes two in a row.
+A single Turing machine implements this balance-game strategy for all such $`k`$. It computes Player 2’s reply from the previous moves and Player 1’s current choice. It does not need $`k`$ as a separate input.
+
+The [stronger bounds](Balance_Game/Results.lean#L60) hold for every $`n`$: Player 1’s name appears at most $`J`$ times in a row on the list for $`n`$, and Player 2’s name never appears twice in a row.
 
 ## Previously proved results
 
