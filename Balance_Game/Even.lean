@@ -53,7 +53,7 @@ private theorem block_of_bounds {x C b : Nat} (hC : 0 < C)
   have lower : ¬(x - 1) / C < b := by rw [Nat.div_lt_iff_lt_mul hC]; omega
   omega
 
-private def uniq : List Nat → List Nat
+def uniq : List Nat → List Nat
   | [] => []
   | x :: xs => if x ∈ xs then uniq xs else x :: uniq xs
 

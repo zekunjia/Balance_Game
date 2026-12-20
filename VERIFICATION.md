@@ -10,16 +10,17 @@ without any compiled artifacts into a fresh directory. `sh verify.sh`
 exited 0. See [the captured output](verification-output.txt) and
 [build instructions](README.md).
 
-* All 104 Lake jobs completed. All 34 public transitive axiom checks passed.
+* All 114 Lake jobs completed. All 46 public transitive axiom checks passed.
   The allow-list is `propext`, `Classical.choice`, `Quot.sound`. These are
   exactly the dependencies of `Balance_Game.Main.verified`, `Balance_Game.Main.compiled`,
   `Balance_Game.Main.theoremA`, `Balance_Game.Main.theoremB`, `Balance_Game.Main.theoremB_columns`
   and `Balance_Game.Main.theoremC`.
-* All seven executable checks passed: four balance histories and three
+* All ten executable checks passed: one even-game history round trip,
+  two five-room transitions, four balance histories, and three
   finite tape-table tests (identity, a failing command at clock 100, and
   branching on the auxiliary stack followed by a push).
-* Kernel replay checked 102 modules, 6571 safe declarations including 4268
-  theorem declarations (including generated helpers). It excluded 73
+* Kernel replay checked 112 modules, 6843 safe declarations including 4469
+  theorem declarations (including generated helpers). It excluded 75
   unsafe/partial compiler and metaprogramming declarations.
 * The replay driver rejects new axioms and direct uses of `sorryAx`.
   A separate scan of the proof library found no proof holes, additional
@@ -38,8 +39,16 @@ also proves existence of one tape program implementing the total balance
 response. [Uniform Theorem D](Balance_Game/Uniform.lean#L33) fixes both the
 strategy and the program before quantifying over all game parameters
 at least `Balance_Game.Balance.J`. Neither depends on the parameter.
-No executable for the full universal machine is needed or
-benchmarked. The large-k even-game theorem remains an existence theorem.
+
+[Uniform Theorem E](Balance_Game/EvenUniform.lean#L28) likewise fixes one
+strategy and one tape program for all parameters at or above the six-stage
+bound. The program takes the earlier offers and the current offer as inputs.
+[Exact computation](Balance_Game/EvenTransfer.lean#L101) covers every
+finite input history, and [legal replies](Balance_Game/EvenUniform.lean#L39)
+are guaranteed on every legal turn. The strategy is independent of the
+order in which the elements of an offer are listed.
+
+These are computability statements, not running-time bounds.
 
 This is a second check with Lean's kernel, not a cross-prover check or an
 independent mathematical referee's certification of the definitions.

@@ -1,6 +1,6 @@
 # Winning strategies in the even and balance games
 
-These Lean 4 proofs show that Player 2 wins both games for all sufficiently large $`k`$. In the balance game, **one computable strategy** works for every such $`k`$, without taking $`k`$ as input.
+These Lean 4 proofs show that in each game, Player 2 has **one computable winning strategy** for all sufficiently large $`k`$.
 
 ## The even game
 
@@ -8,13 +8,15 @@ In each round Player 1 offers a set $`R`$ of $`k`$ distinct positive integers th
 
 In [Theorem 5.3][three], Barmpalias, Zhang and Zhan prove that Player 1 wins for $`k=3`$. They ask who wins for larger values of $`k`$.
 
-**[Theorem E](Balance_Game/Upper.lean#L117).** Player 2 has a deterministic online winning strategy for every
+**[Theorem E (uniform form)](Balance_Game/EvenUniform.lean#L28).** A single computable strategy wins for Player 2 for every
 
 $$
 k\ge 25\cdot 2^{100}(5^6+1)+1.
 $$
 
-In particular, [Player 2 wins for $`k=2^{119}`$](Balance_Game/Upper.lean#L121). The proof does not decide $`k=4`$.
+One [Turing machine](Balance_Game/EvenUniform.lean#L39) computes each reply from Player 1’s previous offers and the current offer. It does not need $`k`$ as a separate input.
+
+In particular, [Player 2 wins](Balance_Game/EvenUniform.lean#L34) for $`k=2^{119}`$. The proof does not decide $`k=4`$.
 
 ## The balance game
 

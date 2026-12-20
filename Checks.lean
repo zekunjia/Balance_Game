@@ -5,6 +5,19 @@ import Lean
 #check Balance_Game.Even.theoremE
 #check Balance_Game.Even.concreteWin
 #check Balance_Game.Even.not_universal
+#print Balance_Game.Even.Computes
+#check Balance_Game.Even.decode_offers
+#check Balance_Game.Even.decode_offer
+#check Balance_Game.Even.reachable_replay
+#check Balance_Game.Even.replay_of_reachable
+#check Balance_Game.Even.Computes.reply
+#check Balance_Game.Even.tapeSix
+#check Balance_Game.Even.computableStrategy_unordered
+#check Balance_Game.Even.computableStrategy_wins
+#check Balance_Game.Even.tapeStrategy
+#check Balance_Game.Even.uniform_computable_win
+#check Balance_Game.Even.computable_concrete_win
+#check Balance_Game.Even.uniform_tape_replies
 #check Balance_Game.Balance.clipped
 #check Balance_Game.Balance.theoremD
 #check Balance_Game.Balance.Wins.mono
@@ -48,7 +61,14 @@ open Lean in
 run_cmd do
   let allowed := [`propext, `Quot.sound, `Classical.choice]
   for name in [``Balance_Game.Even.theoremE, ``Balance_Game.Even.concreteWin, ``Balance_Game.Even.not_universal,
-      ``Balance_Game.Even.unordered, ``Balance_Game.Balance.clipped, ``Balance_Game.Balance.theoremD, ``Balance_Game.Balance.each_move,
+      ``Balance_Game.Even.unordered,
+      ``Balance_Game.Even.decode_offers, ``Balance_Game.Even.decode_offer,
+      ``Balance_Game.Even.reachable_replay, ``Balance_Game.Even.replay_of_reachable,
+      ``Balance_Game.Even.Computes.reply, ``Balance_Game.Even.tapeSix,
+      ``Balance_Game.Even.computableStrategy_unordered, ``Balance_Game.Even.computableStrategy_wins,
+      ``Balance_Game.Even.tapeStrategy, ``Balance_Game.Even.uniform_computable_win,
+      ``Balance_Game.Even.computable_concrete_win, ``Balance_Game.Even.uniform_tape_replies,
+      ``Balance_Game.Balance.clipped, ``Balance_Game.Balance.theoremD, ``Balance_Game.Balance.each_move,
       ``Balance_Game.Balance.Wins.mono, ``Balance_Game.Balance.defense_wins,
       ``Balance_Game.Balance.uniform_computable_win,
       ``Balance_Game.Balance.total_extension, ``Balance_Game.Main.realized, ``Balance_Game.Main.ordinaryABC,
@@ -65,6 +85,11 @@ run_cmd do
     logInfo m!"{name} uses only {deps}"
 
 /-! Cheap executable tests, not substitutes for the proofs. -/
+#guard Balance_Game.Even.decodeOffers (Balance_Game.Even.encodeOffers [[], [3,0], [4,7]]) ==
+  [[], [3,0], [4,7]]
+-- Small five-room inputs exercising distinct and equal endpoints, respectively.
+#guard (Balance_Game.Online.step Balance_Game.Online.init [1,2,3,4,5]).1 == [2]
+#guard (Balance_Game.Online.step Balance_Game.Online.init [0,3,87,100,231]).1 == [0]
 #guard Balance_Game.Balance.defense [] 1 == none
 #guard Balance_Game.Balance.defense [(1,none)] 5 == none
 #guard Balance_Game.Balance.defense [(1,none)] 1 == none
