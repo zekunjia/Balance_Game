@@ -1,0 +1,492 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+✔ [2/103] Built Balance_Game.Blocks (3.6s)
+✔ [3/103] Built Balance_Game.Transducer (4.2s)
+✔ [4/103] Built Balance_Game.Stack (4.5s)
+✔ [5/103] Built Balance_Game.Geometry (4.9s)
+ℹ [6/103] Built Balance_Game.Balance (5.8s)
+info: Balance_Game/Balance.lean:481:0: 'Balance_Game.Balance.balance_of_allocator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/Balance.lean:482:0: 'Balance_Game.Balance.pass_on_inconsistent' depends on axioms: [propext, Quot.sound]
+info: Balance_Game/Balance.lean:483:0: 'Balance_Game.Balance.Bounded.excludes' depends on axioms: [propext, Quot.sound]
+ℹ [7/103] Built Balance_Game.TotalEval (1.0s)
+info: Balance_Game/TotalEval.lean:103:0: 'Balance_Game.Bare.Run.det' does not depend on any axioms
+info: Balance_Game/TotalEval.lean:104:0: 'Balance_Game.Bare.Total.choose' does not depend on any axioms
+✔ [8/103] Built Balance_Game.App (1.0s)
+✔ [9/103] Built Balance_Game.Even (5.6s)
+✔ [10/103] Built Balance_Game.StackControl (5.9s)
+✔ [11/103] Built Balance_Game.TreeStack (5.5s)
+ℹ [12/103] Built Balance_Game.UniversalEval (2.9s)
+info: Balance_Game/UniversalEval.lean:159:0: 'Balance_Game.Bare.interpreter' does not depend on any axioms
+info: Balance_Game/UniversalEval.lean:160:0: 'Balance_Game.Bare.App.det' does not depend on any axioms
+✔ [13/103] Built Balance_Game.Transfer (8.9s)
+✔ [14/103] Built Balance_Game.Tracks (2.3s)
+✔ [15/103] Built Balance_Game.Degrees (13s)
+✔ [16/103] Built Balance_Game.Forest (8.0s)
+✔ [17/103] Built Balance_Game.Costs (14s)
+✔ [18/103] Built Balance_Game.TrackBasic (2.9s)
+ℹ [19/103] Built Balance_Game.TrackIter (4.6s)
+info: Balance_Game/TrackIter.lean:85:0: 'Balance_Game.Bare.tr_iter' does not depend on any axioms
+ℹ [20/103] Built Balance_Game.Allocation (14s)
+info: Balance_Game/Allocation.lean:1128:0: 'Balance_Game.Balance.balance_of_funding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/103] Built Balance_Game.DegreesBalance (8.4s)
+info: Balance_Game/DegreesBalance.lean:253:0: 'Balance_Game.Degrees.wins_delays' depends on axioms: [propext, Quot.sound]
+info: Balance_Game/DegreesBalance.lean:254:0: 'Balance_Game.Degrees.consequences_of_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/DegreesBalance.lean:255:0: 'Balance_Game.Degrees.consequences_of_allocator' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [22/103] Built Balance_Game.Rounding (10s)
+✔ [23/103] Built Balance_Game.FundingParameters (1.7s)
+✔ [24/103] Built Balance_Game.TrackTactic (7.8s)
+✔ [25/103] Built Balance_Game.Parameters (3.4s)
+ℹ [26/103] Built Balance_Game.DegreesMachines (5.1s)
+info: Balance_Game/DegreesMachines.lean:205:0: 'Balance_Game.Degrees.serial_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/DegreesMachines.lean:206:0: 'Balance_Game.Degrees.trial_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/DegreesMachines.lean:207:0: 'Balance_Game.Degrees.mainResults' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [27/103] Built Balance_Game.Rooms (4.8s)
+✔ [28/103] Built Balance_Game.TrackBool (3.9s)
+ℹ [29/103] Built Balance_Game.Window (9.8s)
+info: Balance_Game/Window.lean:468:0: 'Balance_Game.Balance.balance_of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [30/103] Built Balance_Game.TrackNat (8.0s)
+info: Balance_Game/TrackNat.lean:180:0: 'Balance_Game.Bare.tr_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/TrackNat.lean:181:0: 'Balance_Game.Bare.tr_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [31/103] Built Balance_Game.Tree (5.2s)
+✔ [32/103] Built Balance_Game.Options (3.9s)
+ℹ [33/103] Built Balance_Game.DegreesCompiler (9.6s)
+info: Balance_Game/DegreesCompiler.lean:433:0: 'Balance_Game.Degrees.Compiler.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/DegreesCompiler.lean:434:0: 'Balance_Game.Degrees.Compiler.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [34/103] Built Balance_Game.Language (3.1s)
+ℹ [35/103] Built Balance_Game.TrackRat (8.2s)
+info: Balance_Game/TrackRat.lean:212:0: 'Balance_Game.Bare.Fraction.trDivRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/TrackRat.lean:213:0: 'Balance_Game.Bare.Fraction.trLE' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/TrackRat.lean:214:0: 'Balance_Game.Bare.Fraction.trPowRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [36/103] Built Balance_Game.Evaluator (1.1s)
+✔ [37/103] Built Balance_Game.Steps (1.7s)
+✔ [38/103] Built Balance_Game.TrackList (9.8s)
+ℹ [39/103] Built Balance_Game.Edge (7.2s)
+info: Balance_Game/Edge.lean:286:0: 'Balance_Game.Balance.crossed_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [40/103] Built Balance_Game.Variation (19s)
+ℹ [41/103] Built Balance_Game.Locality (2.3s)
+info: Balance_Game/Locality.lean:162:0: 'Balance_Game.Machine.execute_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [42/103] Built Balance_Game.Instructions (1.7s)
+✔ [43/103] Built Balance_Game.Rank (17s)
+✔ [44/103] Built Balance_Game.Encoding (3.5s)
+ℹ [45/103] Built Balance_Game.Filter (1.1s)
+info: Balance_Game/Filter.lean:95:0: 'Balance_Game.Machine.filtered_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/Filter.lean:96:0: 'Balance_Game.Machine.filtered_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/Filter.lean:97:0: 'Balance_Game.Machine.filtered_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [46/103] Built Balance_Game.Funding (21s)
+✔ [47/103] Built Balance_Game.Universal (903ms)
+✔ [48/103] Built Balance_Game.Turing (1.7s)
+✔ [49/103] Built Balance_Game.FundingLedger (706ms)
+✔ [50/103] Built Balance_Game.Invariant (1.6s)
+ℹ [51/103] Built Balance_Game.Invariance (796ms)
+info: Balance_Game/Invariance.lean:64:0: 'Balance_Game.Machine.transfer' depends on axioms: [propext, Quot.sound]
+✔ [52/103] Built Balance_Game.FundingState (879ms)
+✔ [53/103] Built Balance_Game.Patch (1.0s)
+✔ [54/103] Built Balance_Game.StackRows (1.4s)
+✔ [55/103] Built Balance_Game.Price (1.1s)
+✔ [56/103] Built Balance_Game.Accounts (1.1s)
+✔ [57/103] Built Balance_Game.StackMotion (1.5s)
+✔ [58/103] Built Balance_Game.FlowDefs (1.1s)
+✔ [59/103] Built Balance_Game.Decision (1.2s)
+ℹ [60/103] Built Balance_Game.FundingProof (2.4s)
+info: Balance_Game/FundingProof.lean:187:0: 'Balance_Game.Funding.Ledger.funded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/FundingProof.lean:317:0: 'Balance_Game.Funding.Valid.funded' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [61/103] Built Balance_Game.Crossings (1.5s)
+ℹ [62/103] Built Balance_Game.Growth (1.5s)
+info: Balance_Game/Growth.lean:128:0: 'Balance_Game.Growth.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [63/103] Built Balance_Game.StackTape (1.1s)
+✔ [64/103] Built Balance_Game.Pass (2.9s)
+✔ [65/103] Built Balance_Game.Receiver (782ms)
+✔ [66/103] Built Balance_Game.Turnover (956ms)
+ℹ [67/103] Built Balance_Game.Flow (1.3s)
+info: Balance_Game/Flow.lean:254:0: 'Balance_Game.Flow.sends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/Flow.lean:255:0: 'Balance_Game.Flow.receives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/Flow.lean:256:0: 'Balance_Game.Flow.internalNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [68/103] Built Balance_Game.Turn (731ms)
+✔ [69/103] Built Balance_Game.Upper (1.2s)
+✔ [70/103] Built Balance_Game.Exclusive (1.0s)
+✔ [71/103] Built Balance_Game.Sites (1.2s)
+✔ [72/103] Built Balance_Game.Replay (2.0s)
+✔ [73/103] Built Balance_Game.Timing (689ms)
+✔ [74/103] Built Balance_Game.MarkLog (5.6s)
+✔ [75/103] Built Balance_Game.Journal (553ms)
+✔ [76/103] Built Balance_Game.Timeline (613ms)
+✔ [77/103] Built Balance_Game.Certified (574ms)
+✔ [78/103] Built Balance_Game.Defense (2.1s)
+✔ [79/103] Built Balance_Game.Results (1.9s)
+✔ [80/103] Built Balance_Game.Main (746ms)
+✔ [81/103] Built Balance_Game.Bridge (666ms)
+✔ [82/103] Built Balance_Game.TrackStruct (1.5s)
+✔ [83/103] Built Balance_Game.TrackTests (968ms)
+✔ [84/103] Built Balance_Game.TrackEquality (687ms)
+✔ [85/103] Built Balance_Game.TrackSyntaxDefs (1.9s)
+✔ [86/103] Built Balance_Game.Unbounded (1.0s)
+✔ [87/103] Built Balance_Game.TrackScores (2.0s)
+✔ [88/103] Built Balance_Game.TrackAccounts (2.1s)
+✔ [89/103] Built Balance_Game.TrackTape (2.2s)
+✔ [90/103] Built Balance_Game.TrackStreams (2.9s)
+✔ [91/103] Built Balance_Game.TrackGame (3.2s)
+ℹ [92/103] Built Balance_Game.TrackFunding (1.2s)
+info: Balance_Game/TrackFunding.lean:99:0: 'Balance_Game.Bare.trStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Balance_Game/TrackFunding.lean:100:0: 'Balance_Game.Bare.trServe' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [93/103] Built Balance_Game.TrackSyntax (1.8s)
+✔ [94/103] Built Balance_Game.Semi (1.1s)
+✔ [95/103] Built Balance_Game.TrackFixed (1.1s)
+✔ [96/103] Built Balance_Game.TrackTurn (870ms)
+✔ [97/103] Built Balance_Game.TrackPlay (1.3s)
+✔ [98/103] Built Balance_Game.TrackParsing (1.4s)
+ℹ [99/103] Built Balance_Game.TrackDefense (1.1s)
+info: Balance_Game/TrackDefense.lean:105:0: 'Balance_Game.Bare.defense_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [100/103] Built Balance_Game.Executable (1.2s)
+✔ [101/103] Built Balance_Game.Final (611ms)
+✔ [102/103] Built Balance_Game (684ms)
+Build completed successfully (103 jobs).
+Balance_Game.Even.theoremE {k : Nat} (hk : 495207706979157815694687107180134401 ≤ k) :
+  Balance_Game.Even.Winning k Balance_Game.Even.largeStrategy
+Balance_Game.Even.concreteWin : Balance_Game.Even.Winning (2 ^ 119) Balance_Game.Even.largeStrategy
+Balance_Game.Even.not_universal : ¬∀ (k : Nat), k ≥ 4 → ∃ f, Balance_Game.Even.FirstForces k f
+Balance_Game.Balance.clipped : Balance_Game.Balance.AllocatorOK Balance_Game.Balance.J Balance_Game.Balance.allocator
+Balance_Game.Balance.theoremD : Balance_Game.Balance.Wins Balance_Game.Balance.J Balance_Game.Balance.defense
+Balance_Game.Balance.each_move (rs : List Balance_Game.Balance.Round)
+  (h : Balance_Game.Balance.Follows Balance_Game.Balance.defense rs) (a : Nat)
+  (fresh : ¬(Balance_Game.Balance.Letter.A, a) ∈ Balance_Game.Balance.events rs) :
+  Balance_Game.Balance.Chronological (Balance_Game.Balance.events rs) ∧
+    Balance_Game.Balance.Chronological ((Balance_Game.Balance.Letter.A, a) :: Balance_Game.Balance.events rs) ∧
+      Balance_Game.Balance.Legal (Balance_Game.Balance.events rs) (Balance_Game.Balance.defense rs a) ∧
+        Balance_Game.Balance.Chronological (Balance_Game.Balance.events ((a, Balance_Game.Balance.defense rs a) :: rs))
+Balance_Game.Balance.total_extension (rs : List Balance_Game.Balance.Round) (a : Nat)
+  (bad :
+    ¬Balance_Game.Balance.Follows Balance_Game.Balance.defense rs ∨
+      (Balance_Game.Balance.Letter.A, a) ∈ Balance_Game.Balance.events rs) :
+  Balance_Game.Balance.defense rs a = none
+Balance_Game.Main.realized :
+  ∃ K,
+    Balance_Game.Degrees.Lengths Balance_Game.Main.machines K ∧
+      Balance_Game.Machine.Claims K Balance_Game.Main.Enumerable
+def Balance_Game.Machine.Claims : Balance_Game.Degrees.Costs → (Balance_Game.Degrees.SetBits → Prop) → Prop :=
+fun K ce =>
+  (∀ (x : Balance_Game.Degrees.SetBits), ce x → ∃ y, ce y ∧ Balance_Game.Degrees.Compression K x y) ∧
+    (∀ (x y : Balance_Game.Degrees.SetBits),
+        ce x → ce y → ∃ w, ce w ∧ ∀ (r : Balance_Game.Degrees.Order), Balance_Game.Degrees.Join K r x y w) ∧
+      ∀ (r : Balance_Game.Degrees.Order) (x y : Balance_Game.Degrees.SetBits),
+        ce x →
+          ce y →
+            Balance_Game.Degrees.LtDeg K r x y →
+              ∃ z, ce z ∧ Balance_Game.Degrees.LtDeg K r x z ∧ Balance_Game.Degrees.LtDeg K r z y
+Balance_Game.Main.includes_tm {x : Balance_Game.Degrees.SetBits} (h : Balance_Game.Machine.Turing.Enumerable x) :
+  Balance_Game.Main.Enumerable x
+Balance_Game.Main.optimal {K : Balance_Game.Degrees.Costs}
+  (m : Balance_Game.Degrees.Lengths Balance_Game.Main.machines K) (r : Balance_Game.Degrees.Order)
+  (P : Balance_Game.Machine.Turing.Program)
+  (hp :
+    r = Balance_Game.Degrees.Order.pf → Balance_Game.Degrees.Compiler.PrefixFree (Balance_Game.Machine.Turing.run P)) :
+  ∃ c,
+    ∀ (p w : Balance_Game.Degrees.Word) (s : Nat) (x : Balance_Game.Degrees.Word),
+      Balance_Game.Machine.Turing.run P p (Balance_Game.Machine.aux r w) s = some x →
+        Balance_Game.Degrees.Compiler.cost K r x w ≤ List.length p + c
+Balance_Game.Main.ordinaryABC (h : Balance_Game.Main.TapeCompilation) {L : Balance_Game.Degrees.Costs}
+  (tape : Balance_Game.Main.RealizedOnTape L) (opt : Balance_Game.Main.TapeOptimal L) :
+  Balance_Game.Machine.Claims L Balance_Game.Machine.Turing.Enumerable
+structure Balance_Game.Main.TapeCompilation : Prop
+number of parameters: 0
+fields:
+  Balance_Game.Main.TapeCompilation.streams : ∀ (e : Balance_Game.Machine.Term),
+      ∃ P,
+        ∀ (a : Nat),
+          (∃ t,
+              Balance_Game.Machine.eval Balance_Game.Main.basis Balance_Game.Balance.defense Balance_Game.Main.machines
+                  e t a =
+                true) ↔
+            ∃ t, (Balance_Game.Machine.Turing.clock P (Balance_Game.Machine.Turing.unary a) [] t).state = 0
+  Balance_Game.Main.TapeCompilation.interpreters : ∀ (r : Balance_Game.Degrees.Order),
+      ∃ P,
+        ∀ (p w x : Balance_Game.Degrees.Word),
+          (∃ t, Balance_Game.Degrees.Compiler.raw Balance_Game.Main.machines r p w t = some x) ↔
+            ∃ t, Balance_Game.Machine.Turing.run P p (Balance_Game.Machine.aux r w) t = some x
+constructor:
+  Balance_Game.Main.TapeCompilation.mk
+    (streams :
+      ∀ (e : Balance_Game.Machine.Term),
+        ∃ P,
+          ∀ (a : Nat),
+            (∃ t,
+                Balance_Game.Machine.eval Balance_Game.Main.basis Balance_Game.Balance.defense
+                    Balance_Game.Main.machines e t a =
+                  true) ↔
+              ∃ t, (Balance_Game.Machine.Turing.clock P (Balance_Game.Machine.Turing.unary a) [] t).state = 0)
+    (interpreters :
+      ∀ (r : Balance_Game.Degrees.Order),
+        ∃ P,
+          ∀ (p w x : Balance_Game.Degrees.Word),
+            (∃ t, Balance_Game.Degrees.Compiler.raw Balance_Game.Main.machines r p w t = some x) ↔
+              ∃ t, Balance_Game.Machine.Turing.run P p (Balance_Game.Machine.aux r w) t = some x) :
+    Balance_Game.Main.TapeCompilation
+Balance_Game.Degrees.paperABC {M : Balance_Game.Degrees.Machines} {K : Balance_Game.Degrees.Costs}
+  {E : Balance_Game.Degrees.Stream → Prop} (m : Balance_Game.Degrees.Compiler.UniversalMachines M K E)
+  (h : Balance_Game.Degrees.Compiler.Closed M Balance_Game.Balance.defense E) :
+  (∀ (x : Balance_Game.Degrees.SetBits),
+      Balance_Game.Degrees.CE E x → ∃ y, Balance_Game.Degrees.CE E y ∧ Balance_Game.Degrees.Compression K x y) ∧
+    (∀ (x y : Balance_Game.Degrees.SetBits),
+        Balance_Game.Degrees.CE E x →
+          Balance_Game.Degrees.CE E y →
+            ∃ w,
+              Balance_Game.Degrees.CE E w ∧ ∀ (r : Balance_Game.Degrees.Order), Balance_Game.Degrees.Join K r x y w) ∧
+      ∀ (r : Balance_Game.Degrees.Order) (x y : Balance_Game.Degrees.SetBits),
+        Balance_Game.Degrees.CE E x →
+          Balance_Game.Degrees.CE E y →
+            Balance_Game.Degrees.LtDeg K r x y →
+              ∃ z, Balance_Game.Degrees.CE E z ∧ Balance_Game.Degrees.LtDeg K r x z ∧ Balance_Game.Degrees.LtDeg K r z y
+def Balance_Game.Machine.Turing.Enumerable : Balance_Game.Degrees.SetBits → Prop :=
+fun x =>
+  ∃ P,
+    ∀ (a : Nat),
+      x a = true ↔ ∃ t, (Balance_Game.Machine.Turing.clock P (Balance_Game.Machine.Turing.unary a) [] t).state = 0
+def Balance_Game.Main.ExactTapeCosts : Balance_Game.Degrees.Costs → Prop :=
+fun K =>
+  ∀ (r : Balance_Game.Degrees.Order),
+    ∃ P,
+      (r = Balance_Game.Degrees.Order.pf →
+          Balance_Game.Degrees.Compiler.PrefixFree (Balance_Game.Machine.Turing.run P)) ∧
+        Balance_Game.Degrees.Shortest (fun p w => Balance_Game.Machine.Turing.run P p (Balance_Game.Machine.aux r w))
+          (Balance_Game.Degrees.Compiler.cost K r)
+structure Balance_Game.Degrees.Shortest (m : Balance_Game.Degrees.Steps)
+  (cost : Balance_Game.Degrees.Word → Balance_Game.Degrees.Word → Nat) : Prop
+number of parameters: 2
+fields:
+  Balance_Game.Degrees.Shortest.keep : ∀ (p y : Balance_Game.Degrees.Word) (s : Nat) (x : Balance_Game.Degrees.Word),
+      m p y s = some x → ∀ (t : Nat), s ≤ t → m p y t = some x
+  Balance_Game.Degrees.Shortest.lower : ∀ (p y : Balance_Game.Degrees.Word) (s : Nat) (x : Balance_Game.Degrees.Word),
+      m p y s = some x → cost x y ≤ List.length p
+  Balance_Game.Degrees.Shortest.attain : ∀ (x y : Balance_Game.Degrees.Word),
+      ∃ p s, m p y s = some x ∧ List.length p = cost x y
+constructor:
+  Balance_Game.Degrees.Shortest.mk {m : Balance_Game.Degrees.Steps}
+    {cost : Balance_Game.Degrees.Word → Balance_Game.Degrees.Word → Nat}
+    (keep :
+      ∀ (p y : Balance_Game.Degrees.Word) (s : Nat) (x : Balance_Game.Degrees.Word),
+        m p y s = some x → ∀ (t : Nat), s ≤ t → m p y t = some x)
+    (lower :
+      ∀ (p y : Balance_Game.Degrees.Word) (s : Nat) (x : Balance_Game.Degrees.Word),
+        m p y s = some x → cost x y ≤ List.length p)
+    (attain : ∀ (x y : Balance_Game.Degrees.Word), ∃ p s, m p y s = some x ∧ List.length p = cost x y) :
+    Balance_Game.Degrees.Shortest m cost
+def Balance_Game.Main.TapeOptimal : Balance_Game.Degrees.Costs → Prop :=
+fun L =>
+  ∀ (r : Balance_Game.Degrees.Order) (P : Balance_Game.Machine.Turing.Program),
+    (r = Balance_Game.Degrees.Order.pf → Balance_Game.Degrees.Compiler.PrefixFree (Balance_Game.Machine.Turing.run P)) →
+      ∃ c,
+        ∀ (p w : Balance_Game.Degrees.Word) (s : Nat) (x : Balance_Game.Degrees.Word),
+          Balance_Game.Machine.Turing.run P p (Balance_Game.Machine.aux r w) s = some x →
+            Balance_Game.Degrees.Compiler.cost L r x w ≤ List.length p + c
+Balance_Game.Main.compiled : Balance_Game.Main.TapeCompilation
+Balance_Game.Main.exact_sets : Balance_Game.Main.Enumerable = Balance_Game.Machine.Turing.Enumerable
+Balance_Game.Bare.tapeDefense :
+  ∃ P,
+    ∀ (h : List Balance_Game.Balance.Round) (a : Nat) (x : Balance_Game.Degrees.Word),
+      (∃ t,
+          Balance_Game.Machine.Turing.run P (Balance_Game.Bare.encodeHistory h) (Balance_Game.Machine.Turing.unary a)
+              t =
+            some x) ↔
+        x = Balance_Game.Bare.encodeReply (Balance_Game.Balance.defense h a)
+Balance_Game.Bare.decode_history (h : List Balance_Game.Balance.Round) :
+  Balance_Game.Bare.decodeHistory (Balance_Game.Bare.encodeHistory h) = h
+Balance_Game.Bare.decode_reply (r : Option Nat) : Balance_Game.Bare.decodeReply (Balance_Game.Bare.encodeReply r) = r
+Balance_Game.Bare.realize {m : Balance_Game.Degrees.Steps} (h : Balance_Game.Bare.Tr m)
+  (stable : Balance_Game.Degrees.Compiler.Persists m) :
+  ∃ P,
+    ∀ (p w x : Balance_Game.Degrees.Word),
+      (∃ t, m p w t = some x) ↔ ∃ t, Balance_Game.Machine.Turing.run P p w t = some x
+Balance_Game.Stack.toTape (c : Balance_Game.Stack.Cmd) :
+  ∃ P,
+    ∀ (p w x : Balance_Game.Stack.Word),
+      Balance_Game.Stack.Output c p w x ↔ ∃ t, Balance_Game.Machine.Turing.run P p w t = some x
+Balance_Game.Bare.toStack (c : Balance_Game.Bare.Code) :
+  ∃ f, ∀ (p w x : List Bool), Balance_Game.Bare.Output c p w x ↔ Balance_Game.Stack.Output f p w x
+Balance_Game.Bare.interpreter :
+  ∃ c, ∀ (f x y : Balance_Game.Bare.V), Balance_Game.Bare.App f x y → Balance_Game.Bare.Run c (f.pair x) y
+Balance_Game.Main.standard :
+  Balance_Game.Main.ExactTapeCosts Balance_Game.Main.standardCosts ∧
+    Balance_Game.Main.TapeOptimal Balance_Game.Main.standardCosts
+Balance_Game.Main.allResults :
+  Balance_Game.Machine.Claims Balance_Game.Main.standardCosts Balance_Game.Machine.Turing.Enumerable
+Balance_Game.Main.verified :
+  ∃ K,
+    Balance_Game.Main.ExactTapeCosts K ∧
+      Balance_Game.Main.TapeOptimal K ∧ Balance_Game.Machine.Claims K Balance_Game.Machine.Turing.Enumerable
+Balance_Game.Main.theoremA (x : Balance_Game.Degrees.SetBits) (hx : Balance_Game.Machine.Turing.Enumerable x) :
+  ∃ y,
+    Balance_Game.Machine.Turing.Enumerable y ∧
+      ∃ c,
+        ∀ (n : Nat),
+          Balance_Game.Main.standardCosts.cond (Balance_Game.Degrees.pre x n) (Balance_Game.Degrees.pre y (n / 2)) ≤ c ∧
+            Balance_Game.Main.standardCosts.cond (Balance_Game.Degrees.pre y (n / 2)) (Balance_Game.Degrees.pre x n) ≤ c
+Balance_Game.Main.theoremB (x y : Balance_Game.Degrees.SetBits) (hx : Balance_Game.Machine.Turing.Enumerable x)
+  (hy : Balance_Game.Machine.Turing.Enumerable y) :
+  ∃ w,
+    Balance_Game.Machine.Turing.Enumerable w ∧
+      ∀ (r : Balance_Game.Degrees.Order), Balance_Game.Degrees.Join Balance_Game.Main.standardCosts r x y w
+def Balance_Game.Main.ColumnClaims : Balance_Game.Degrees.Costs → Prop :=
+fun K =>
+  (∀ (x : Balance_Game.Degrees.SetBits),
+      Balance_Game.Machine.Turing.Enumerable x →
+        ∀ (p : Bool),
+          ∃ u,
+            Balance_Game.Machine.Turing.Enumerable u ∧
+              Balance_Game.Degrees.column p u ∧
+                Balance_Game.Degrees.Same K (Balance_Game.Degrees.full x) (Balance_Game.Degrees.full u)) ∧
+    ∀ (u v : Balance_Game.Degrees.SetBits),
+      Balance_Game.Machine.Turing.Enumerable u →
+        Balance_Game.Machine.Turing.Enumerable v →
+          Balance_Game.Degrees.column true u →
+            Balance_Game.Degrees.column false v →
+              Balance_Game.Machine.Turing.Enumerable (Balance_Game.Degrees.supBits u v) ∧
+                (∀ (r : Balance_Game.Degrees.Order),
+                    Balance_Game.Degrees.Join K r u v (Balance_Game.Degrees.supBits u v)) ∧
+                  ∀ (x y : Balance_Game.Degrees.SetBits),
+                    Balance_Game.Degrees.Same K (Balance_Game.Degrees.full x) (Balance_Game.Degrees.full u) →
+                      Balance_Game.Degrees.Same K (Balance_Game.Degrees.full y) (Balance_Game.Degrees.full v) →
+                        ∀ (r : Balance_Game.Degrees.Order),
+                          Balance_Game.Degrees.Join K r x y (Balance_Game.Degrees.supBits u v)
+Balance_Game.Main.theoremB_columns : Balance_Game.Main.ColumnClaims Balance_Game.Main.standardCosts
+Balance_Game.Main.columnsAnyOptimal {K : Balance_Game.Degrees.Costs} (h : Balance_Game.Main.ExactTapeCosts K)
+  (opt : Balance_Game.Main.TapeOptimal K) : Balance_Game.Main.ColumnClaims K
+Balance_Game.Main.theoremC (r : Balance_Game.Degrees.Order) (x y : Balance_Game.Degrees.SetBits)
+  (hx : Balance_Game.Machine.Turing.Enumerable x) (hy : Balance_Game.Machine.Turing.Enumerable y)
+  (lt : Balance_Game.Degrees.LtDeg Balance_Game.Main.standardCosts r x y) :
+  ∃ z,
+    Balance_Game.Machine.Turing.Enumerable z ∧
+      Balance_Game.Degrees.LtDeg Balance_Game.Main.standardCosts r x z ∧
+        Balance_Game.Degrees.LtDeg Balance_Game.Main.standardCosts r z y
+Balance_Game.Main.anyOptimal {K : Balance_Game.Degrees.Costs} (h : Balance_Game.Main.ExactTapeCosts K)
+  (opt : Balance_Game.Main.TapeOptimal K) : Balance_Game.Machine.Claims K Balance_Game.Machine.Turing.Enumerable
+Balance_Game.Even.theoremE uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Even.concreteWin uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Even.not_universal uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Even.unordered uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Balance.clipped uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Balance.theoremD uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Balance.each_move uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Balance.total_extension uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Main.realized uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Main.ordinaryABC uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Main.includes_tm uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Main.optimal uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Degrees.paperABC uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Main.compiled uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Main.exact_sets uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Bare.tapeDefense uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Bare.decode_history uses only [propext]
+Balance_Game.Bare.decode_reply uses only [propext]
+Balance_Game.Bare.realize uses only [propext, Classical.choice, Quot.sound]
+Balance_Game.Stack.toTape uses only [Quot.sound, propext, Classical.choice]
+Balance_Game.Bare.toStack uses only [propext, Classical.choice, Quot.sound]
+Balance_Game.Bare.interpreter uses only []
+Balance_Game.Main.standard uses only [Classical.choice, propext, Quot.sound]
+Balance_Game.Main.allResults uses only [Classical.choice, propext, Quot.sound]
+Balance_Game.Main.verified uses only [Classical.choice, propext, Quot.sound]
+Balance_Game.Main.theoremA uses only [Classical.choice, propext, Quot.sound]
+Balance_Game.Main.theoremB uses only [Classical.choice, propext, Quot.sound]
+Balance_Game.Main.theoremC uses only [Classical.choice, propext, Quot.sound]
+Balance_Game.Main.anyOptimal uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Main.theoremB_columns uses only [Classical.choice, propext, Quot.sound]
+Balance_Game.Main.columnsAnyOptimal uses only [Classical.choice, propext, Quot.sound]
+Replayed Balance_Game.Transducer: 118 safe declarations
+Replayed Balance_Game.App: 46 safe declarations
+Replayed Balance_Game.Tracks: 32 safe declarations
+Replayed Balance_Game.TrackBasic: 31 safe declarations
+Replayed Balance_Game.TrackTactic: 7 safe declarations
+Replayed Balance_Game.TrackBool: 7 safe declarations
+Replayed Balance_Game.TrackIter: 16 safe declarations
+Replayed Balance_Game.TrackNat: 48 safe declarations
+Replayed Balance_Game.TrackList: 70 safe declarations
+Replayed Balance_Game.Costs: 86 safe declarations
+Replayed Balance_Game.Geometry: 59 safe declarations
+Replayed Balance_Game.Blocks: 21 safe declarations
+Replayed Balance_Game.Transfer: 104 safe declarations
+Replayed Balance_Game.Rounding: 114 safe declarations
+Replayed Balance_Game.Parameters: 15 safe declarations
+Replayed Balance_Game.Forest: 68 safe declarations
+Replayed Balance_Game.Even: 101 safe declarations
+Replayed Balance_Game.Rooms: 81 safe declarations
+Replayed Balance_Game.Tree: 68 safe declarations
+Replayed Balance_Game.Rank: 167 safe declarations
+Replayed Balance_Game.Invariant: 68 safe declarations
+Replayed Balance_Game.Patch: 53 safe declarations
+Replayed Balance_Game.Pass: 40 safe declarations
+Replayed Balance_Game.Upper: 27 safe declarations
+Replayed Balance_Game.Balance: 210 safe declarations
+Replayed Balance_Game.Allocation: 343 safe declarations
+Replayed Balance_Game.FundingParameters: 5 safe declarations
+Replayed Balance_Game.Funding: 225 safe declarations
+Replayed Balance_Game.FundingLedger: 59 safe declarations
+Replayed Balance_Game.FundingState: 51 safe declarations
+Replayed Balance_Game.Window: 164 safe declarations
+Replayed Balance_Game.Price: 32 safe declarations
+Replayed Balance_Game.Options: 62 safe declarations
+Replayed Balance_Game.Decision: 31 safe declarations
+Replayed Balance_Game.Variation: 286 safe declarations
+Replayed Balance_Game.Receiver: 13 safe declarations
+Replayed Balance_Game.Edge: 72 safe declarations
+Replayed Balance_Game.Crossings: 18 safe declarations
+Replayed Balance_Game.FlowDefs: 9 safe declarations
+Replayed Balance_Game.Turn: 57 safe declarations
+Replayed Balance_Game.Turnover: 39 safe declarations
+Replayed Balance_Game.Replay: 32 safe declarations
+Replayed Balance_Game.Exclusive: 29 safe declarations
+Replayed Balance_Game.Timing: 26 safe declarations
+Replayed Balance_Game.Growth: 17 safe declarations
+Replayed Balance_Game.Accounts: 84 safe declarations
+Replayed Balance_Game.MarkLog: 60 safe declarations
+Replayed Balance_Game.Journal: 38 safe declarations
+Replayed Balance_Game.Sites: 31 safe declarations
+Replayed Balance_Game.Timeline: 14 safe declarations
+Replayed Balance_Game.Flow: 61 safe declarations
+Replayed Balance_Game.FundingProof: 94 safe declarations
+Replayed Balance_Game.Certified: 18 safe declarations
+Replayed Balance_Game.Defense: 5 safe declarations
+Replayed Balance_Game.Degrees: 317 safe declarations
+Replayed Balance_Game.DegreesBalance: 50 safe declarations
+Replayed Balance_Game.DegreesMachines: 108 safe declarations
+Replayed Balance_Game.DegreesCompiler: 209 safe declarations
+Replayed Balance_Game.Results: 24 safe declarations
+Replayed Balance_Game.Language: 133 safe declarations
+Replayed Balance_Game.Evaluator: 24 safe declarations
+Replayed Balance_Game.Instructions: 34 safe declarations
+Replayed Balance_Game.Steps: 32 safe declarations
+Replayed Balance_Game.Encoding: 169 safe declarations
+Replayed Balance_Game.Locality: 69 safe declarations
+Replayed Balance_Game.Universal: 31 safe declarations
+Replayed Balance_Game.Invariance: 12 safe declarations
+Replayed Balance_Game.Turing: 200 safe declarations
+Replayed Balance_Game.Filter: 17 safe declarations
+Replayed Balance_Game.Main: 13 safe declarations
+Replayed Balance_Game.TrackStruct: 86 safe declarations
+Replayed Balance_Game.TrackTests: 19 safe declarations
+Replayed Balance_Game.TrackEquality: 9 safe declarations
+Replayed Balance_Game.TrackGame: 79 safe declarations
+Replayed Balance_Game.TrackRat: 54 safe declarations
+Replayed Balance_Game.TrackScores: 24 safe declarations
+Replayed Balance_Game.TrackAccounts: 15 safe declarations
+Replayed Balance_Game.TrackFunding: 24 safe declarations
+Replayed Balance_Game.TrackTurn: 7 safe declarations
+Replayed Balance_Game.TrackDefense: 27 safe declarations
+Replayed Balance_Game.TrackTape: 31 safe declarations
+Replayed Balance_Game.TrackPlay: 39 safe declarations
+Replayed Balance_Game.TrackSyntaxDefs: 17 safe declarations
+Replayed Balance_Game.TrackSyntax: 70 safe declarations
+Replayed Balance_Game.TrackParsing: 26 safe declarations
+Replayed Balance_Game.TrackStreams: 38 safe declarations
+Replayed Balance_Game.TrackFixed: 10 safe declarations
+Replayed Balance_Game.Stack: 132 safe declarations
+Replayed Balance_Game.TreeStack: 144 safe declarations
+Replayed Balance_Game.StackControl: 195 safe declarations
+Replayed Balance_Game.StackRows: 156 safe declarations
+Replayed Balance_Game.StackMotion: 119 safe declarations
+Replayed Balance_Game.StackTape: 43 safe declarations
+Replayed Balance_Game.TotalEval: 17 safe declarations
+Replayed Balance_Game.UniversalEval: 21 safe declarations
+Replayed Balance_Game.Unbounded: 29 safe declarations
+Replayed Balance_Game.Semi: 6 safe declarations
+Replayed Balance_Game.Bridge: 14 safe declarations
+Replayed Balance_Game.Executable: 20 safe declarations
+Replayed Balance_Game.Final: 21 safe declarations
+Replayed Balance_Game: 0 safe declarations
+Kernel replay OK: 101 modules, 6566 safe declarations (4264 theorem declarations including generated helpers); skipped 73 unsafe/partial compiler declarations.
