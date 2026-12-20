@@ -2,6 +2,8 @@
 
 These Lean 4 proofs show that in both the even game and the balance game, Player 2 has **a computable winning strategy** for all sufficiently large $`k`$.
 
+A paper presenting these results and their proofs is in preparation.
+
 ## The even game
 
 In each round, Player 1 offers a set $`R`$ of $`k`$ distinct positive integers. None of these integers may have appeared in any previous offer by Player 1. Player 2 must choose an even integer in $`[\min R,\max R]`$ that Player 2 has never chosen before. Either player may use a number previously chosen by the other. Player 2 wins by continuing to reply forever.
