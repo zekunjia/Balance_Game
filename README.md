@@ -1,10 +1,10 @@
 # Winning strategies in the even and balance games
 
-These Lean 4 proofs show that in each game, Player 2 has **one computable winning strategy** for all sufficiently large $`k`$.
+These Lean 4 proofs show that in both the even game and the balance game, Player 2 has **a computable winning strategy** for all sufficiently large $`k`$.
 
 ## The even game
 
-In each round Player 1 offers a set $`R`$ of $`k`$ distinct positive integers that Player 1 has never offered before. Player 2 must choose an even integer in $`[\min R,\max R]`$ that Player 2 has never chosen before. Either player may use a number previously chosen by the other. Player 2 wins by continuing to reply forever.
+In each round, Player 1 offers a set $`R`$ of $`k`$ distinct positive integers. None of these integers may have appeared in any previous offer by Player 1. Player 2 must choose an even integer in $`[\min R,\max R]`$ that Player 2 has never chosen before. Either player may use a number previously chosen by the other. Player 2 wins by continuing to reply forever.
 
 In [Theorem 5.3][three], Barmpalias, Zhang and Zhan prove that Player 1 wins for $`k=3`$. They ask who wins for larger values of $`k`$.
 
@@ -29,7 +29,7 @@ The sets $`A`$ and $`D`$ may overlap. If both players choose the same number, th
 
 **Winning rule.** For each $`n\ge 0`$, keep an initially empty list. Whenever a player chooses a number at most $`n`$, append that player’s name to the list for $`n`$. Passes and choices greater than $`n`$ leave that list unchanged.
 
-Player 1 wins as soon as either player’s name appears $`k+1`$ times in a row on any list, even if this happens on Player 1’s move before Player 2 can reply. Player 2 wins if this never happens.
+Player 1 wins as soon as either player’s name appears $`k+1`$ times in a row on any list. Player 2 wins if this never happens.
 
 > **Remark on the corrected balance game.** We take this to be the intended rule in [BZZ, §5.1][games]. For example, if both players choose $`4`$, both names appear on the list for $`n=4`$, even though the second choice leaves $`A\cup D`$ unchanged.
 
@@ -43,7 +43,7 @@ A single Turing machine implements this balance-game strategy for all such $`k`$
 
 The [stronger bounds](Balance_Game/Results.lean#L60) hold for every $`n`$: Player 1’s name appears at most $`J`$ times in a row on the list for $`n`$, and Player 2’s name never appears twice in a row.
 
-## Previously proved results
+## Consequences of the balance-game strategy
 
 For a set $`X`$, write $`X_n`$ for its first $`n`$ membership bits. Write $`C`$ for plain and $`K`$ for prefix-free Kolmogorov complexity. The three orders compare $`X`$ with $`Y`$ by requiring $`C(X_n\mid Y_n)=O(1)`$, $`C(X_n)\le C(Y_n)+O(1)`$ or $`K(X_n)\le K(Y_n)+O(1)`$, respectively.
 
