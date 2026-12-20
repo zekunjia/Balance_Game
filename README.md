@@ -45,11 +45,19 @@ The [stronger bounds](Balance_Game/Results.lean#L60) hold for every $`n`$: Playe
 
 ## Consequences of the balance-game strategy
 
-For a set $`X`$, write $`X_n`$ for its first $`n`$ membership bits. Write $`C`$ for plain and $`K`$ for prefix-free Kolmogorov complexity. The three orders compare $`X`$ with $`Y`$ by requiring $`C(X_n\mid Y_n)=O(1)`$, $`C(X_n)\le C(Y_n)+O(1)`$ or $`K(X_n)\le K(Y_n)+O(1)`$, respectively.
+For $`X\subseteq\mathbb N`$, let $`X_n`$ denote the first $`n`$ bits of the characteristic sequence of $`X`$. Write $`C`$ for plain Kolmogorov complexity and $`K`$ for prefix-free Kolmogorov complexity.
+
+We use the three preorders defined in [BZZ, Table 1][orders]. In each definition, the constant in $`O(1)`$ is independent of $`n`$.
+
+- **Relative Kolmogorov:** $`X\le_{rK}Y`$ if and only if $`C(X_n\mid Y_n)=O(1)`$.
+- **Plain Kolmogorov:** $`X\le_C Y`$ if and only if $`C(X_n)\le C(Y_n)+O(1)`$.
+- **Prefix-free Kolmogorov:** $`X\le_K Y`$ if and only if $`K(X_n)\le K(Y_n)+O(1)`$.
+
+For each preorder, two sets have the same degree if each is below the other.
 
 - **[Gainless strong compression](Balance_Game/Final.lean#L74).** For every computably enumerable (c.e.) set $`X`$ there is a single c.e. set $`Y`$ such that, for $`m=\lfloor n/2\rfloor`$, both $`C(X_n\mid Y_m)`$ and $`C(Y_m\mid X_n)`$ are bounded independently of $`n`$.
-- **[Least upper bounds](Balance_Game/Final.lean#L80).** Every pair of c.e. sets has a common c.e. join for all three orders, even when competing upper bounds need not be c.e.
-- **[Density](Balance_Game/Final.lean#L84).** In each order, any two strictly comparable c.e. degrees have a c.e. degree strictly between them.
+- **[Least upper bounds](Balance_Game/Final.lean#L80).** Every pair of c.e. sets has a common c.e. join for all three preorders, even when competing upper bounds need not be c.e.
+- **[Density](Balance_Game/Final.lean#L84).** For each preorder, any two strictly comparable c.e. degrees have a c.e. degree strictly between them.
 
 ## Build and verify
 
@@ -65,5 +73,6 @@ The [script](verify.sh) builds the library, [checks the axiom dependencies](Chec
 
 - **BZZ.** George Barmpalias, Xiaoyan Zhang and Bohua Zhan. *Compression of enumerations and gain*. Annals of Pure and Applied Logic **177**(10), 103792, 2026. [DOI](https://doi.org/10.1016/j.apal.2026.103792) · [arXiv:2304.03030v2](https://arxiv.org/abs/2304.03030v2). Section, theorem and page numbers above refer to the second arXiv version.
 
+[orders]: https://arxiv.org/pdf/2304.03030v2#page=3
 [games]: https://arxiv.org/pdf/2304.03030v2#page=16
 [three]: https://arxiv.org/pdf/2304.03030v2#page=19
