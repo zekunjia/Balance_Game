@@ -7,6 +7,10 @@ import Lean
 #check Balance_Game.Even.not_universal
 #check Balance_Game.Balance.clipped
 #check Balance_Game.Balance.theoremD
+#check Balance_Game.Balance.Wins.mono
+#check Balance_Game.Balance.defense_wins
+#print Balance_Game.Balance.Computes
+#check Balance_Game.Balance.uniform_computable_win
 #check Balance_Game.Balance.each_move
 #check Balance_Game.Balance.total_extension
 #check Balance_Game.Main.realized
@@ -45,6 +49,8 @@ run_cmd do
   let allowed := [`propext, `Quot.sound, `Classical.choice]
   for name in [``Balance_Game.Even.theoremE, ``Balance_Game.Even.concreteWin, ``Balance_Game.Even.not_universal,
       ``Balance_Game.Even.unordered, ``Balance_Game.Balance.clipped, ``Balance_Game.Balance.theoremD, ``Balance_Game.Balance.each_move,
+      ``Balance_Game.Balance.Wins.mono, ``Balance_Game.Balance.defense_wins,
+      ``Balance_Game.Balance.uniform_computable_win,
       ``Balance_Game.Balance.total_extension, ``Balance_Game.Main.realized, ``Balance_Game.Main.ordinaryABC,
       ``Balance_Game.Main.includes_tm, ``Balance_Game.Main.optimal, ``Balance_Game.Degrees.paperABC,
       ``Balance_Game.Main.compiled, ``Balance_Game.Main.exact_sets, ``Balance_Game.Bare.tapeDefense,

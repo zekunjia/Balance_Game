@@ -1,150 +1,164 @@
 Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
-✔ [2/103] Built Balance_Game.Blocks (3.6s)
-✔ [3/103] Built Balance_Game.Transducer (4.2s)
-✔ [4/103] Built Balance_Game.Stack (4.5s)
-✔ [5/103] Built Balance_Game.Geometry (4.9s)
-ℹ [6/103] Built Balance_Game.Balance (5.8s)
+✔ [2/104] Built Balance_Game.Blocks (4.5s)
+✔ [3/104] Built Balance_Game.Transducer (5.1s)
+✔ [4/104] Built Balance_Game.Stack (5.3s)
+✔ [5/104] Built Balance_Game.Geometry (5.6s)
+ℹ [6/104] Built Balance_Game.Balance (7.6s)
 info: Balance_Game/Balance.lean:481:0: 'Balance_Game.Balance.balance_of_allocator' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/Balance.lean:482:0: 'Balance_Game.Balance.pass_on_inconsistent' depends on axioms: [propext, Quot.sound]
 info: Balance_Game/Balance.lean:483:0: 'Balance_Game.Balance.Bounded.excludes' depends on axioms: [propext, Quot.sound]
-ℹ [7/103] Built Balance_Game.TotalEval (1.0s)
+ℹ [7/104] Built Balance_Game.TotalEval (2.5s)
 info: Balance_Game/TotalEval.lean:103:0: 'Balance_Game.Bare.Run.det' does not depend on any axioms
 info: Balance_Game/TotalEval.lean:104:0: 'Balance_Game.Bare.Total.choose' does not depend on any axioms
-✔ [8/103] Built Balance_Game.App (1.0s)
-✔ [9/103] Built Balance_Game.Even (5.6s)
-✔ [10/103] Built Balance_Game.StackControl (5.9s)
-✔ [11/103] Built Balance_Game.TreeStack (5.5s)
-ℹ [12/103] Built Balance_Game.UniversalEval (2.9s)
+✔ [8/104] Built Balance_Game.App (2.3s)
+✔ [9/104] Built Balance_Game.Even (4.9s)
+✔ [10/104] Built Balance_Game.StackControl (5.3s)
+ℹ [11/104] Built Balance_Game.UniversalEval (3.4s)
 info: Balance_Game/UniversalEval.lean:159:0: 'Balance_Game.Bare.interpreter' does not depend on any axioms
 info: Balance_Game/UniversalEval.lean:160:0: 'Balance_Game.Bare.App.det' does not depend on any axioms
-✔ [13/103] Built Balance_Game.Transfer (8.9s)
-✔ [14/103] Built Balance_Game.Tracks (2.3s)
-✔ [15/103] Built Balance_Game.Degrees (13s)
-✔ [16/103] Built Balance_Game.Forest (8.0s)
-✔ [17/103] Built Balance_Game.Costs (14s)
-✔ [18/103] Built Balance_Game.TrackBasic (2.9s)
-ℹ [19/103] Built Balance_Game.TrackIter (4.6s)
+✔ [12/104] Built Balance_Game.TreeStack (6.2s)
+✔ [13/104] Built Balance_Game.Transfer (9.9s)
+✔ [14/104] Built Balance_Game.Tracks (3.7s)
+✔ [15/104] Built Balance_Game.Degrees (16s)
+✔ [16/104] Built Balance_Game.Costs (16s)
+✔ [17/104] Built Balance_Game.Forest (9.2s)
+ℹ [18/104] Built Balance_Game.TrackIter (2.3s)
 info: Balance_Game/TrackIter.lean:85:0: 'Balance_Game.Bare.tr_iter' does not depend on any axioms
-ℹ [20/103] Built Balance_Game.Allocation (14s)
+✔ [19/104] Built Balance_Game.TrackBasic (2.7s)
+ℹ [20/104] Built Balance_Game.Allocation (10s)
 info: Balance_Game/Allocation.lean:1128:0: 'Balance_Game.Balance.balance_of_funding' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [21/103] Built Balance_Game.DegreesBalance (8.4s)
+ℹ [21/104] Built Balance_Game.DegreesBalance (2.6s)
 info: Balance_Game/DegreesBalance.lean:253:0: 'Balance_Game.Degrees.wins_delays' depends on axioms: [propext, Quot.sound]
 info: Balance_Game/DegreesBalance.lean:254:0: 'Balance_Game.Degrees.consequences_of_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/DegreesBalance.lean:255:0: 'Balance_Game.Degrees.consequences_of_allocator' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [22/103] Built Balance_Game.Rounding (10s)
-✔ [23/103] Built Balance_Game.FundingParameters (1.7s)
-✔ [24/103] Built Balance_Game.TrackTactic (7.8s)
-✔ [25/103] Built Balance_Game.Parameters (3.4s)
-ℹ [26/103] Built Balance_Game.DegreesMachines (5.1s)
+✔ [22/104] Built Balance_Game.Rounding (5.1s)
+✔ [23/104] Built Balance_Game.FundingParameters (1.6s)
+✔ [24/104] Built Balance_Game.Parameters (1.7s)
+✔ [25/104] Built Balance_Game.TrackTactic (4.1s)
+ℹ [26/104] Built Balance_Game.DegreesMachines (3.3s)
 info: Balance_Game/DegreesMachines.lean:205:0: 'Balance_Game.Degrees.serial_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/DegreesMachines.lean:206:0: 'Balance_Game.Degrees.trial_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/DegreesMachines.lean:207:0: 'Balance_Game.Degrees.mainResults' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [27/103] Built Balance_Game.Rooms (4.8s)
-✔ [28/103] Built Balance_Game.TrackBool (3.9s)
-ℹ [29/103] Built Balance_Game.Window (9.8s)
+✔ [27/104] Built Balance_Game.Rooms (4.0s)
+✔ [28/104] Built Balance_Game.TrackBool (3.3s)
+ℹ [29/104] Built Balance_Game.Window (6.2s)
 info: Balance_Game/Window.lean:468:0: 'Balance_Game.Balance.balance_of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [30/103] Built Balance_Game.TrackNat (8.0s)
+ℹ [30/104] Built Balance_Game.TrackNat (5.5s)
 info: Balance_Game/TrackNat.lean:180:0: 'Balance_Game.Bare.tr_div' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/TrackNat.lean:181:0: 'Balance_Game.Bare.tr_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [31/103] Built Balance_Game.Tree (5.2s)
-✔ [32/103] Built Balance_Game.Options (3.9s)
-ℹ [33/103] Built Balance_Game.DegreesCompiler (9.6s)
+✔ [31/104] Built Balance_Game.Tree (3.3s)
+✔ [32/104] Built Balance_Game.Options (2.6s)
+ℹ [33/104] Built Balance_Game.DegreesCompiler (7.1s)
 info: Balance_Game/DegreesCompiler.lean:433:0: 'Balance_Game.Degrees.Compiler.main' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/DegreesCompiler.lean:434:0: 'Balance_Game.Degrees.Compiler.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [34/103] Built Balance_Game.Language (3.1s)
-ℹ [35/103] Built Balance_Game.TrackRat (8.2s)
+✔ [34/104] Built Balance_Game.Language (1.9s)
+ℹ [35/104] Built Balance_Game.TrackRat (5.8s)
 info: Balance_Game/TrackRat.lean:212:0: 'Balance_Game.Bare.Fraction.trDivRat' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/TrackRat.lean:213:0: 'Balance_Game.Bare.Fraction.trLE' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/TrackRat.lean:214:0: 'Balance_Game.Bare.Fraction.trPowRat' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [36/103] Built Balance_Game.Evaluator (1.1s)
-✔ [37/103] Built Balance_Game.Steps (1.7s)
-✔ [38/103] Built Balance_Game.TrackList (9.8s)
-ℹ [39/103] Built Balance_Game.Edge (7.2s)
+✔ [36/104] Built Balance_Game.Evaluator (1.0s)
+✔ [37/104] Built Balance_Game.Steps (2.2s)
+ℹ [38/104] Built Balance_Game.Edge (7.4s)
 info: Balance_Game/Edge.lean:286:0: 'Balance_Game.Balance.crossed_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [40/103] Built Balance_Game.Variation (19s)
-ℹ [41/103] Built Balance_Game.Locality (2.3s)
+✔ [39/104] Built Balance_Game.TrackList (8.3s)
+✔ [40/104] Built Balance_Game.Variation (15s)
+ℹ [41/104] Built Balance_Game.Locality (2.6s)
 info: Balance_Game/Locality.lean:162:0: 'Balance_Game.Machine.execute_local' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [42/103] Built Balance_Game.Instructions (1.7s)
-✔ [43/103] Built Balance_Game.Rank (17s)
-✔ [44/103] Built Balance_Game.Encoding (3.5s)
-ℹ [45/103] Built Balance_Game.Filter (1.1s)
+✔ [42/104] Built Balance_Game.Instructions (2.5s)
+✔ [43/104] Built Balance_Game.Rank (14s)
+✔ [44/104] Built Balance_Game.Encoding (4.6s)
+ℹ [45/104] Built Balance_Game.Filter (2.1s)
 info: Balance_Game/Filter.lean:95:0: 'Balance_Game.Machine.filtered_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/Filter.lean:96:0: 'Balance_Game.Machine.filtered_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/Filter.lean:97:0: 'Balance_Game.Machine.filtered_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [46/103] Built Balance_Game.Funding (21s)
-✔ [47/103] Built Balance_Game.Universal (903ms)
-✔ [48/103] Built Balance_Game.Turing (1.7s)
-✔ [49/103] Built Balance_Game.FundingLedger (706ms)
-✔ [50/103] Built Balance_Game.Invariant (1.6s)
-ℹ [51/103] Built Balance_Game.Invariance (796ms)
+✔ [46/104] Built Balance_Game.Funding (18s)
+✔ [47/104] Built Balance_Game.Universal (1.7s)
+✔ [48/104] Built Balance_Game.Turing (3.7s)
+✔ [49/104] Built Balance_Game.Invariant (4.0s)
+✔ [50/104] Built Balance_Game.FundingLedger (2.8s)
+ℹ [51/104] Built Balance_Game.Invariance (2.7s)
 info: Balance_Game/Invariance.lean:64:0: 'Balance_Game.Machine.transfer' depends on axioms: [propext, Quot.sound]
-✔ [52/103] Built Balance_Game.FundingState (879ms)
-✔ [53/103] Built Balance_Game.Patch (1.0s)
-✔ [54/103] Built Balance_Game.StackRows (1.4s)
-✔ [55/103] Built Balance_Game.Price (1.1s)
-✔ [56/103] Built Balance_Game.Accounts (1.1s)
-✔ [57/103] Built Balance_Game.StackMotion (1.5s)
-✔ [58/103] Built Balance_Game.FlowDefs (1.1s)
-✔ [59/103] Built Balance_Game.Decision (1.2s)
-ℹ [60/103] Built Balance_Game.FundingProof (2.4s)
+✔ [52/104] Built Balance_Game.Patch (3.3s)
+✔ [53/104] Built Balance_Game.StackRows (4.2s)
+✔ [54/104] Built Balance_Game.FundingState (2.8s)
+✔ [55/104] Built Balance_Game.Price (3.1s)
+✔ [56/104] Built Balance_Game.StackMotion (3.3s)
+✔ [57/104] Built Balance_Game.Accounts (3.2s)
+✔ [58/104] Built Balance_Game.Crossings (2.2s)
+✔ [59/104] Built Balance_Game.FlowDefs (3.1s)
+✔ [60/104] Built Balance_Game.Decision (3.6s)
+ℹ [61/104] Built Balance_Game.Growth (4.1s)
+info: Balance_Game/Growth.lean:128:0: 'Balance_Game.Growth.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [62/104] Built Balance_Game.StackTape (4.4s)
+ℹ [63/104] Built Balance_Game.FundingProof (8.1s)
 info: Balance_Game/FundingProof.lean:187:0: 'Balance_Game.Funding.Ledger.funded' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/FundingProof.lean:317:0: 'Balance_Game.Funding.Valid.funded' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [61/103] Built Balance_Game.Crossings (1.5s)
-ℹ [62/103] Built Balance_Game.Growth (1.5s)
-info: Balance_Game/Growth.lean:128:0: 'Balance_Game.Growth.update' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [63/103] Built Balance_Game.StackTape (1.1s)
-✔ [64/103] Built Balance_Game.Pass (2.9s)
-✔ [65/103] Built Balance_Game.Receiver (782ms)
-✔ [66/103] Built Balance_Game.Turnover (956ms)
-ℹ [67/103] Built Balance_Game.Flow (1.3s)
+✔ [64/104] Built Balance_Game.Pass (9.7s)
+✔ [65/104] Built Balance_Game.Receiver (3.4s)
+✔ [66/104] Built Balance_Game.Turnover (3.7s)
+ℹ [67/104] Built Balance_Game.Flow (5.4s)
 info: Balance_Game/Flow.lean:254:0: 'Balance_Game.Flow.sends' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/Flow.lean:255:0: 'Balance_Game.Flow.receives' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/Flow.lean:256:0: 'Balance_Game.Flow.internalNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [68/103] Built Balance_Game.Turn (731ms)
-✔ [69/103] Built Balance_Game.Upper (1.2s)
-✔ [70/103] Built Balance_Game.Exclusive (1.0s)
-✔ [71/103] Built Balance_Game.Sites (1.2s)
-✔ [72/103] Built Balance_Game.Replay (2.0s)
-✔ [73/103] Built Balance_Game.Timing (689ms)
-✔ [74/103] Built Balance_Game.MarkLog (5.6s)
-✔ [75/103] Built Balance_Game.Journal (553ms)
-✔ [76/103] Built Balance_Game.Timeline (613ms)
-✔ [77/103] Built Balance_Game.Certified (574ms)
-✔ [78/103] Built Balance_Game.Defense (2.1s)
-✔ [79/103] Built Balance_Game.Results (1.9s)
-✔ [80/103] Built Balance_Game.Main (746ms)
-✔ [81/103] Built Balance_Game.Bridge (666ms)
-✔ [82/103] Built Balance_Game.TrackStruct (1.5s)
-✔ [83/103] Built Balance_Game.TrackTests (968ms)
-✔ [84/103] Built Balance_Game.TrackEquality (687ms)
-✔ [85/103] Built Balance_Game.TrackSyntaxDefs (1.9s)
-✔ [86/103] Built Balance_Game.Unbounded (1.0s)
-✔ [87/103] Built Balance_Game.TrackScores (2.0s)
-✔ [88/103] Built Balance_Game.TrackAccounts (2.1s)
-✔ [89/103] Built Balance_Game.TrackTape (2.2s)
-✔ [90/103] Built Balance_Game.TrackStreams (2.9s)
-✔ [91/103] Built Balance_Game.TrackGame (3.2s)
-ℹ [92/103] Built Balance_Game.TrackFunding (1.2s)
+✔ [68/104] Built Balance_Game.Turn (3.1s)
+✔ [69/104] Built Balance_Game.Upper (5.8s)
+✔ [70/104] Built Balance_Game.Exclusive (2.0s)
+✔ [71/104] Built Balance_Game.Sites (3.8s)
+✔ [72/104] Built Balance_Game.Replay (8.0s)
+✔ [73/104] Built Balance_Game.Timing (3.3s)
+✔ [74/104] Built Balance_Game.MarkLog (20s)
+✔ [75/104] Built Balance_Game.Journal (3.4s)
+✔ [76/104] Built Balance_Game.Timeline (1.1s)
+✔ [77/104] Built Balance_Game.Certified (2.9s)
+✔ [78/104] Built Balance_Game.Defense (15s)
+✔ [79/104] Built Balance_Game.Results (2.3s)
+✔ [80/104] Built Balance_Game.Main (1.2s)
+✔ [81/104] Built Balance_Game.Bridge (1.0s)
+✔ [82/104] Built Balance_Game.TrackStruct (7.1s)
+✔ [83/104] Built Balance_Game.TrackTests (1.4s)
+✔ [84/104] Built Balance_Game.TrackEquality (1.7s)
+✔ [85/104] Built Balance_Game.TrackSyntaxDefs (5.9s)
+✔ [86/104] Built Balance_Game.Unbounded (5.0s)
+✔ [87/104] Built Balance_Game.TrackScores (6.5s)
+✔ [88/104] Built Balance_Game.TrackAccounts (7.1s)
+✔ [89/104] Built Balance_Game.TrackTape (9.5s)
+✔ [90/104] Built Balance_Game.TrackStreams (10s)
+✔ [91/104] Built Balance_Game.TrackGame (12s)
+✔ [92/104] Built Balance_Game.Semi (3.8s)
+✔ [93/104] Built Balance_Game.TrackFixed (4.2s)
+✔ [94/104] Built Balance_Game.TrackPlay (3.7s)
+ℹ [95/104] Built Balance_Game.TrackFunding (8.9s)
 info: Balance_Game/TrackFunding.lean:99:0: 'Balance_Game.Bare.trStep' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Balance_Game/TrackFunding.lean:100:0: 'Balance_Game.Bare.trServe' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [93/103] Built Balance_Game.TrackSyntax (1.8s)
-✔ [94/103] Built Balance_Game.Semi (1.1s)
-✔ [95/103] Built Balance_Game.TrackFixed (1.1s)
-✔ [96/103] Built Balance_Game.TrackTurn (870ms)
-✔ [97/103] Built Balance_Game.TrackPlay (1.3s)
-✔ [98/103] Built Balance_Game.TrackParsing (1.4s)
-ℹ [99/103] Built Balance_Game.TrackDefense (1.1s)
+✔ [96/104] Built Balance_Game.TrackSyntax (13s)
+✔ [97/104] Built Balance_Game.TrackTurn (6.0s)
+✔ [98/104] Built Balance_Game.TrackParsing (5.4s)
+ℹ [99/104] Built Balance_Game.TrackDefense (2.4s)
 info: Balance_Game/TrackDefense.lean:105:0: 'Balance_Game.Bare.defense_program' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [100/103] Built Balance_Game.Executable (1.2s)
-✔ [101/103] Built Balance_Game.Final (611ms)
-✔ [102/103] Built Balance_Game (684ms)
-Build completed successfully (103 jobs).
+✔ [100/104] Built Balance_Game.Executable (2.6s)
+✔ [101/104] Built Balance_Game.Uniform (1.9s)
+✔ [102/104] Built Balance_Game.Final (2.1s)
+✔ [103/104] Built Balance_Game (964ms)
+Build completed successfully (104 jobs).
 Balance_Game.Even.theoremE {k : Nat} (hk : 495207706979157815694687107180134401 ≤ k) :
   Balance_Game.Even.Winning k Balance_Game.Even.largeStrategy
 Balance_Game.Even.concreteWin : Balance_Game.Even.Winning (2 ^ 119) Balance_Game.Even.largeStrategy
 Balance_Game.Even.not_universal : ¬∀ (k : Nat), k ≥ 4 → ∃ f, Balance_Game.Even.FirstForces k f
 Balance_Game.Balance.clipped : Balance_Game.Balance.AllocatorOK Balance_Game.Balance.J Balance_Game.Balance.allocator
 Balance_Game.Balance.theoremD : Balance_Game.Balance.Wins Balance_Game.Balance.J Balance_Game.Balance.defense
+Balance_Game.Balance.Wins.mono {j k : Nat} {σ : Balance_Game.Balance.Strategy} (win : Balance_Game.Balance.Wins j σ)
+  (le : j ≤ k) : Balance_Game.Balance.Wins k σ
+Balance_Game.Balance.defense_wins (k : Nat) (hk : Balance_Game.Balance.J ≤ k) :
+  Balance_Game.Balance.Wins k Balance_Game.Balance.defense
+def Balance_Game.Balance.Computes : Balance_Game.Machine.Turing.Program → Balance_Game.Balance.Strategy → Prop :=
+fun P σ =>
+  ∀ (h : List Balance_Game.Balance.Round) (a : Nat) (x : Balance_Game.Degrees.Word),
+    (∃ t,
+        Balance_Game.Machine.Turing.run P (Balance_Game.Bare.encodeHistory h) (Balance_Game.Machine.Turing.unary a) t =
+          some x) ↔
+      x = Balance_Game.Bare.encodeReply (σ h a)
+Balance_Game.Balance.uniform_computable_win :
+  ∃ σ P, Balance_Game.Balance.Computes P σ ∧ ∀ (k : Nat), k ≥ Balance_Game.Balance.J → Balance_Game.Balance.Wins k σ
 Balance_Game.Balance.each_move (rs : List Balance_Game.Balance.Round)
   (h : Balance_Game.Balance.Follows Balance_Game.Balance.defense rs) (a : Nat)
   (fresh : ¬(Balance_Game.Balance.Letter.A, a) ∈ Balance_Game.Balance.events rs) :
@@ -364,6 +378,9 @@ Balance_Game.Even.unordered uses only [propext, Quot.sound, Classical.choice]
 Balance_Game.Balance.clipped uses only [propext, Quot.sound, Classical.choice]
 Balance_Game.Balance.theoremD uses only [propext, Quot.sound, Classical.choice]
 Balance_Game.Balance.each_move uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Balance.Wins.mono uses only []
+Balance_Game.Balance.defense_wins uses only [propext, Quot.sound, Classical.choice]
+Balance_Game.Balance.uniform_computable_win uses only [propext, Quot.sound, Classical.choice]
 Balance_Game.Balance.total_extension uses only [propext, Quot.sound, Classical.choice]
 Balance_Game.Main.realized uses only [propext, Quot.sound, Classical.choice]
 Balance_Game.Main.ordinaryABC uses only [propext, Quot.sound, Classical.choice]
@@ -488,5 +505,6 @@ Replayed Balance_Game.Semi: 6 safe declarations
 Replayed Balance_Game.Bridge: 14 safe declarations
 Replayed Balance_Game.Executable: 20 safe declarations
 Replayed Balance_Game.Final: 21 safe declarations
+Replayed Balance_Game.Uniform: 5 safe declarations
 Replayed Balance_Game: 0 safe declarations
-Kernel replay OK: 101 modules, 6566 safe declarations (4264 theorem declarations including generated helpers); skipped 73 unsafe/partial compiler declarations.
+Kernel replay OK: 102 modules, 6571 safe declarations (4268 theorem declarations including generated helpers); skipped 73 unsafe/partial compiler declarations.

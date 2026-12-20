@@ -10,7 +10,7 @@ without any compiled artifacts into a fresh directory. `sh verify.sh`
 exited 0. See [the captured output](verification-output.txt) and
 [build instructions](README.md).
 
-* All 103 Lake jobs completed. All 31 public transitive axiom checks passed.
+* All 104 Lake jobs completed. All 34 public transitive axiom checks passed.
   The allow-list is `propext`, `Classical.choice`, `Quot.sound`. These are
   exactly the dependencies of `Balance_Game.Main.verified`, `Balance_Game.Main.compiled`,
   `Balance_Game.Main.theoremA`, `Balance_Game.Main.theoremB`, `Balance_Game.Main.theoremB_columns`
@@ -18,7 +18,7 @@ exited 0. See [the captured output](verification-output.txt) and
 * All seven executable checks passed: four balance histories and three
   finite tape-table tests (identity, a failing command at clock 100, and
   branching on the auxiliary stack followed by a push).
-* Kernel replay checked 101 modules, 6566 safe declarations including 4264
+* Kernel replay checked 102 modules, 6571 safe declarations including 4268
   theorem declarations (including generated helpers). It excluded 73
   unsafe/partial compiler and metaprogramming declarations.
 * The replay driver rejects new axioms and direct uses of `sorryAx`.
@@ -35,7 +35,10 @@ statements cover ordinary one-tape c.e. domains, exact shortest lengths
 and optimality in three modes, A–C including the column assertions, and
 invariance under changes of optimal machines. [Balance_Game/Executable.lean](Balance_Game/Executable.lean)
 also proves existence of one tape program implementing the total balance
-response. No executable for the full universal machine is needed or
+response. [Uniform Theorem D](Balance_Game/Uniform.lean#L33) fixes both the
+strategy and the program before quantifying over all game parameters
+at least `Balance_Game.Balance.J`. Neither depends on the parameter.
+No executable for the full universal machine is needed or
 benchmarked. The large-k even-game theorem remains an existence theorem.
 
 This is a second check with Lean's kernel, not a cross-prover check or an
